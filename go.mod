@@ -91,6 +91,7 @@ require (
 	go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc v0.67.0 // indirect
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.70.0 // indirect
 	go.opentelemetry.io/otel v1.47.0 // indirect
+	go.opentelemetry.io/otel/log v1.47.0 // indirect
 	go.opentelemetry.io/otel/metric v1.47.0 // indirect
 	go.opentelemetry.io/otel/sdk v1.47.0 // indirect
 	go.opentelemetry.io/otel/sdk/metric v1.47.0 // indirect
@@ -126,4 +127,5 @@ require (
 )
 
 exclude github.com/kcp-dev/kcp/sdk v0.0.0-00010101000000-000000000000
-replace github.com/vmware-tanzu/velero => github.com/openshift/velero oadp-1.6
+
+replace github.com/vmware-tanzu/velero => github.com/openshift/velero v0.10.2-0.20261217000130-73b13c16347c
